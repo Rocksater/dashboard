@@ -8,6 +8,11 @@ import Signup from "./pages/signup";
 
 import { BrowserRouter,Routes,Route } from "react-router-dom";
 import Layout from "./layout/layout";
+import DashboardPage from "./dashboard/pages/dashboard";
+import LayoutPage from "./dashboard/layout/layout"; 
+
+
+
 
 function App(){
   return(
@@ -17,12 +22,19 @@ function App(){
       <Route path="/" element={<Layout/>}>
       <Route index element={<HomePage/>}/>
       <Route path="/signup" element={<Signup/>}/>
-      
-
-      
       <Route path="/About" element={<AboutPage/>}/>
       <Route path="/services" element={<ServicePage/>}/>
       </Route>
+{/* app for dashboard */}
+ 
+      <Route path="/dashboard" element={<LayoutPage/>}>
+      <Route index element={<DashboardPage/>}/>
+
+
+      </Route>
+
+
+
      </Routes>
     </BrowserRouter>
     
